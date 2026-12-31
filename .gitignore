@@ -3,5 +3,13 @@ echo .env >> .gitignore
 echo # Backend > backend\README.md
 echo # Frontend > frontend\README.md
 notes.md
+
+# Environment & secrets
 .env
+
+# Dependencies & build
 node_modules
+
+# Postman
+.postman/
+postman/
